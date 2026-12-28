@@ -2,7 +2,7 @@ TPJ-TIME 最小时间复制原型
 版本: v0.1.1
 日期: 2026-12-28
 
-GitHub: https://github.com/603133463-sketch/TPJ-TIME-pilot-v0.1.1
+GitHub: GitHub: https://github.com/wi-cogneuro/TPJ-TIME-pilot-v0.1.1
 DOI: https://doi.org/10.5281/zenodo.25719964
 
 内容:
