@@ -1,0 +1,5 @@
+﻿subject_id,condition,trial_index,is_practice,target_ms,reproduced_ms,rel_error,abs_error,passage_rating,confidence,flag_outlier,standard_onset_time,copy_onset_time,copy_offset_time,timestamp
+DEV_ESC_MID,sham,0,1,10000,8728.58,0.8729,1271.42,3,3,0,8.6215,20.9617,29.6903,2026-12-28T16:07:41
+DEV_ESC_MID,sham,1,1,10000,8541.76,0.8542,1458.24,3,3,0,34.4928,45.8368,54.3786,2026-12-28T16:08:05
+DEV_ESC_MID,sham,0,0,10000,4164.24,0.4164,5835.76,3,4,0,59.1223,70.7172,74.8814,2026-12-28T16:08:25
+DEV_ESC_MID,sham,1,0,15000,13081.13,0.8721,1918.87,4,4,0,85.7781,102.3083,115.3895,2026-12-28T16:09:05
