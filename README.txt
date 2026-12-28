@@ -2,6 +2,9 @@ TPJ-TIME 最小时间复制原型
 版本: v0.1.1
 日期: 2026-12-28
 
+GitHub: https://github.com/603133463-sketch/TPJ-TIME-pilot-v0.1.1
+DOI: https://doi.org/10.5281/zenodo.25719964
+
 内容:
 - 最小 PsychoPy / Python 程序 (5 / 10 / 15 s 时间复制 + 流逝感 1-7 + 信心 1-7)
 - 开发者自测 CSV (10 试次, 无 tDCS, 仅工程可行性验证)
